@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Palette (Exact Figma Jelajahin Tokens) -->
+    <color name="brand_navy_dark">#00164E</color>
+    <color name="brand_navy">#002779</color>
+    <color name="brand_blue">#063BA8</color>
+    <color name="brand_blue_mid">#0A3DA9</color>
+    <color name="brand_blue_soft">#E2E7FF</color>
+    <color name="brand_blue_tint">#EAEDFF</color>
+    <color name="brand_blue_pale">#F2F3FF</color>
+    <color name="brand_blue_border">#DCE1FF</color>
+    <color name="brand_blue_light_stroke">#B5C4FF</color>
+
+    <!-- Gold & Orange Accent -->
+    <color name="brand_gold">#FEB700</color>
+    <color name="brand_gold_end">#FFD86B</color>
+    <color name="brand_gold_soft">#FFDEA8</color>
+    <color name="brand_gold_bg">#FFF4CC</color>
+    <color name="brand_gold_text">#7C5800</color>
+    <color name="brand_gold_dark">#271900</color>
+    <color name="brand_orange">#FF6B00</color>
+
+    <!-- Neutrals & Surfaces -->
+    <color name="bg_page">#FAF8FF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_input">#F2F3FF</color>
+    <color name="bg_divider">#E8ECFA</color>
+    <color name="text_primary">#131B2E</color>
+    <color name="text_secondary">#444653</color>
+    <color name="text_muted">#747684</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Semantic Status Colors -->
+    <color name="status_green">#005030</color>
+    <color name="status_green_dark">#003720</color>
+    <color name="status_green_dot">#16A34A</color>
+    <color name="status_green_mint">#59DE9B</color>
+    <color name="status_green_bg">#DCFCE7</color>
+    <color name="status_green_card_bg">#DDFCEB</color>
+
+    <color name="status_amber">#7C5800</color>
+    <color name="status_amber_dot">#EAB308</color>
+    <color name="status_amber_bg">#FEF3C7</color>
+
+    <color name="status_red">#BA1A1A</color>
+    <color name="status_red_dark">#93000A</color>
+    <color name="status_red_dot">#EF4444</color>
+    <color name="status_red_bg">#FFDAD6</color>
+
+    <!-- Glass Overlays -->
+    <color name="glass_white_16">#29FFFFFF</color>
+    <color name="glass_white_24">#3DFFFFFF</color>
+    <color name="glass_navy_70">#B300164E</color>
+    <color name="glass_navy_85">#D9002779</color>
+</resources>

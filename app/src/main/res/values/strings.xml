@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jelajahin</string>
+    <string name="brand_title">JELAJAHIN</string>
+    <string name="brand_subtitle">THEME PARK</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_wahana">Wahana</string>
+    <string name="nav_tiket">Tiket</string>
+    <string name="nav_jelajah">Jelajah</string>
+    <string name="nav_akun">Akun</string>
+</resources>

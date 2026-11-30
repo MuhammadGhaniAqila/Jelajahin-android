@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="22dp">
+
+    <View
+        android:layout_width="42dp"
+        android:layout_height="4dp"
+        android:background="@drawable/bg_pill_blue_soft" />
+
+    <TextView
+        android:id="@+id/tvQrSheetBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_pill_gold"
+        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        android:text="VIRTUAL QUEUE PASS"
+        android:textColor="@color/brand_gold_dark"
+        android:textSize="10sp" />
+
+    <TextView
+        android:id="@+id/tvQrSheetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+        android:text="Lintas Langit Coaster"
+        android:textColor="@color/brand_navy"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tvQrSheetNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+        android:text="#LL-042"
+        android:textColor="@color/brand_blue"
+        android:textSize="26sp" />
+
+    <com.smktelkom.jelajahin.ui.QrCodeView
+        android:id="@+id/qrSheetCodeView"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:layout_marginTop="14dp" />
+
+    <TextView
+        android:id="@+id/tvQrSheetMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_input_box"
+        android:fontFamily="@font/plus_jakarta_sans_semibold"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:padding="12dp"
+        android:text="Kloter 4 (2 Orang)\n14:15 - 14:30 WIB\nPintu Jalur Cepat (Virtual Gate B)"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQrSheetClose"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/plus_jakarta_sans_bold"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="Tutup Barcode"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        app:backgroundTint="@color/brand_navy"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>

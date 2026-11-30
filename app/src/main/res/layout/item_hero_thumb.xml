@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardThumb"
+    android:layout_width="148dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="10dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/brand_blue_border"
+    app:strokeWidth="1.5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="7dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="76dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/imgThumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_ride_lintas_langit"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.Jelajahin.Pill" />
+
+            <TextView
+                android:id="@+id/tvCrowdBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|end"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_pill_red"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:paddingHorizontal="7dp"
+                android:paddingVertical="2dp"
+                android:text="Padat"
+                android:textColor="@color/status_red_dark"
+                android:textSize="9sp" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvThumbZone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:letterSpacing="0.04"
+            android:maxLines="1"
+            android:text="ZONA EKSTREM"
+            android:textColor="@color/brand_blue"
+            android:textSize="9sp" />
+
+        <TextView
+            android:id="@+id/tvThumbName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:maxLines="1"
+            android:text="Lintas Langit"
+            android:textColor="@color/text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvThumbHeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="1dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            android:text="Min. 125 cm"
+            android:textColor="@color/text_muted"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
